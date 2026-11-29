@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-25",
+  "atualizado_em": "2026-11-29",
   "produtos": [
     {
       "id": "01",
@@ -45,6 +45,86 @@
       "link": "https://meli.la/2nu3GYG",
       "imagem": "https://achadeiradolar.github.io/midia/lote-001/05/carrossel_1.jpg",
       "publicado_em": "2026-11-25"
+    },
+    {
+      "id": "06",
+      "titulo": "Cortina de Luz LED Fio de Fada 300 LEDs 3x3 m com Controle",
+      "preco": 25.15,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/4LLKN3lBQp",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/06/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "07",
+      "titulo": "Projetor LED Natalino com 16 Temas e Rotação",
+      "preco": 39.88,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/4qHaxzrKdb",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/07/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "08",
+      "titulo": "Cascata Chuva de Meteoro 8 Tubos LED 50 cm Bivolt",
+      "preco": 38.99,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/1CLDfrbf6",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/08/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "09",
+      "titulo": "Fio de Fada 2 m com Luzes LED (Cordão de Luzinhas)",
+      "preco": 7.99,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/5fqhxZMY8B",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/09/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "10",
+      "titulo": "Kit 12 Flores Natalinas com Glitter para Árvore de Natal",
+      "preco": 30.0,
+      "loja": "Mercado Livre",
+      "nicho": "natal",
+      "link": "https://meli.la/1S38Uju",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/10/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "11",
+      "titulo": "Toalha de Mesa Natalina Oxford 4, 6 e 8 Lugares",
+      "preco": 35.7,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/40iTyXxMkB",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/11/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "12",
+      "titulo": "Kit 6 Vasos Decorativos com Planta Artificial",
+      "preco": 39.0,
+      "loja": "Mercado Livre",
+      "nicho": "decoracao",
+      "link": "https://meli.la/2kQmteu",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/12/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
+    },
+    {
+      "id": "13",
+      "titulo": "Jiboia Artificial Pendente 90 cm com Vaso Espelhado",
+      "preco": 28.0,
+      "loja": "Mercado Livre",
+      "nicho": "decoracao",
+      "link": "https://meli.la/1tu1wpC",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-002/13/carrossel_1.jpg",
+      "publicado_em": "2026-11-29"
     }
   ]
 }

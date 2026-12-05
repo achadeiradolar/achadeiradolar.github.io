@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-04",
   "produtos": [
     {
       "id": "01",
@@ -125,6 +125,86 @@
       "link": "https://meli.la/1tu1wpC",
       "imagem": "https://achadeiradolar.github.io/midia/lote-002/13/carrossel_1.jpg",
       "publicado_em": "2026-12-02"
+    },
+    {
+      "id": "14",
+      "titulo": "Kit 5 Festões Nevados para Árvore de Natal (Stronex)",
+      "preco": 25.99,
+      "loja": "Mercado Livre",
+      "nicho": "natal",
+      "link": "https://meli.la/2TVp5DU",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/14/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "15",
+      "titulo": "Kit 4 Capas de Almofada 40x40 Suede com Zíper Invisível",
+      "preco": 31.99,
+      "loja": "Shopee",
+      "nicho": "decoracao",
+      "link": "https://s.shopee.com.br/9Kk8iM7HCp",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/15/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "16",
+      "titulo": "Guirlanda de Natal 33 cm com Fio de Fada",
+      "preco": 22.99,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/1LhrB3Hp9H",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/16/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "17",
+      "titulo": "Petisqueira de Natal em Madeira Pinus (Gorro, Presente, Estrela, Pinheiro)",
+      "preco": 23.99,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/3VmLlm8jNI",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/17/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "18",
+      "titulo": "Cascata 400 LEDs 10 m Branco Quente 8 Funções (Laruno)",
+      "preco": 61.0,
+      "loja": "Mercado Livre",
+      "nicho": "natal",
+      "link": "https://meli.la/2Bq2RCK",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/18/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "19",
+      "titulo": "Kit 4 Caixas Organizadoras Dobráveis para Guarda-Roupa",
+      "preco": 58.99,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/27WF5Ra",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/19/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "20",
+      "titulo": "Tábua de Corte Dupla Face em Aço Inox 304",
+      "preco": 39.17,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/249ktDZ",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/20/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
+    },
+    {
+      "id": "21",
+      "titulo": "Mesa de Cabeceira Retrô Compacta com Nicho",
+      "preco": 32.89,
+      "loja": "Shopee",
+      "nicho": "decoracao",
+      "link": "https://s.shopee.com.br/1BOQylUuVl",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-003/21/carrossel_1.jpg",
+      "publicado_em": "2026-12-04"
     }
   ]
 }

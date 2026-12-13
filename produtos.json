@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "produtos": [
     {
       "id": "01",
@@ -205,6 +205,86 @@
       "link": "https://s.shopee.com.br/1BOQylUuVl",
       "imagem": "https://achadeiradolar.github.io/midia/lote-003/21/carrossel_1.jpg",
       "publicado_em": "2026-12-07"
+    },
+    {
+      "id": "22",
+      "titulo": "Kit 12 Laços de Natal com Glitter (Dourado e Vermelho)",
+      "preco": 21.9,
+      "loja": "Mercado Livre",
+      "nicho": "natal",
+      "link": "https://meli.la/2e7rQQG",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/22/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "23",
+      "titulo": "Porta Talheres Organizador de Gaveta Preto (5 divisórias)",
+      "preco": 19.0,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/1o7o7uF",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/23/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "24",
+      "titulo": "Kit 8 Estrelas de Acrílico Espelhado com Palavras para Árvore",
+      "preco": 19.9,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/W8v8BOGSC",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/24/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "25",
+      "titulo": "Almofada de Natal em Formato de Laço",
+      "preco": 42.9,
+      "loja": "Shopee",
+      "nicho": "natal",
+      "link": "https://s.shopee.com.br/8KrmTRv2cM",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/25/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "26",
+      "titulo": "Mini Abajur Luz Noturna LED de Tomada (Bivolt)",
+      "preco": 19.87,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/2WuYf7s",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/26/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "27",
+      "titulo": "Kit 6 Laços de Veludo Vermelho para Árvore de Natal",
+      "preco": 44.91,
+      "loja": "Mercado Livre",
+      "nicho": "natal",
+      "link": "https://meli.la/2hvNhSe",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/27/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "28",
+      "titulo": "Abajur LED Sem Fio Recarregável Dourado (luz ajustável no toque)",
+      "preco": 39.53,
+      "loja": "Mercado Livre",
+      "nicho": "decoracao",
+      "link": "https://meli.la/1PJxwfg",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/28/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "29",
+      "titulo": "Kit 3 Organizadores de Geladeira com Tampa e Escorredor",
+      "preco": 39.0,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/2dgDhUN",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-004/29/carrossel_1.jpg",
+      "publicado_em": "2026-12-13"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28",
+  "atualizado_em": "2026-12-30",
   "produtos": [
     {
       "id": "01",
@@ -285,6 +285,56 @@
       "link": "https://meli.la/2dgDhUN",
       "imagem": "https://achadeiradolar.github.io/midia/lote-004/29/carrossel_1.jpg",
       "publicado_em": "2026-12-13"
+    },
+    {
+      "id": "30",
+      "titulo": "Kit 6 Sousplats Dourados Redondos 37 cm (jogo americano)",
+      "preco": 40.9,
+      "loja": "Mercado Livre",
+      "nicho": "decoracao",
+      "link": "https://meli.la/1TRLQ6i",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-005/30/carrossel_1.jpg",
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "id": "31",
+      "titulo": "Kit 3 Velas de LED com Chama que se Move (com pilhas)",
+      "preco": 44.5,
+      "loja": "Mercado Livre",
+      "nicho": "decoracao",
+      "link": "https://meli.la/2ZQ7nMz",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-005/31/carrossel_1.jpg",
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "id": "32",
+      "titulo": "Kit 2 Colmeias Organizadoras de Gaveta (24 divisórias cada)",
+      "preco": 30.9,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/2PhtJK3",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-005/32/carrossel_1.jpg",
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "id": "33",
+      "titulo": "Mop Giratório Perfect Pro 16 L com Cesto Inox e 3 Refis",
+      "preco": 163.25,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/2Fz7H1r",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-005/33/carrossel_1.jpg",
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "id": "34",
+      "titulo": "Organizador de Maquiagem Giratório 360º Transparente (Vittak)",
+      "preco": 46.9,
+      "loja": "Mercado Livre",
+      "nicho": "casa",
+      "link": "https://meli.la/1GLpeUm",
+      "imagem": "https://achadeiradolar.github.io/midia/lote-005/34/carrossel_1.jpg",
+      "publicado_em": "2026-12-30"
     }
   ]
 }
